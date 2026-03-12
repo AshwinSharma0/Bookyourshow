@@ -1,0 +1,31 @@
+{% load static %}
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1
+        <title>Book Your Show</title>
+        <link rel = "stylesheet" href = "{% static 'users/css/basic.css' %}">
+        <link rel = "stylesheet" href = "{% static 'users/css/navbar.css' %}">
+        </head>
+        <body>
+            <div class = "navbar">
+                <div class = "logo">
+                    <a href = "{% url 'home' %}">Book Your Show</a>
+                </div>
+                <ul class = "nav-links">
+                    {% if user.is_authenticated %}
+                        <li><a href = "{% url 'profile' %}">Profile</a></li>
+                        <li><a href = "{% url 'logout' %}">Logout</a></li>
+                    {% else %}
+                        <li><a href = "{% url 'login' %}">Login</a></li>
+                        <li><a href = "{% url 'register' %}">Register</a></li>
+                    {% endif %}
+                </ul>
+            </div>
+            <div class = "content">
+                {% block content %}
+                {% endblock %}
+            </div>
+            </body>
+            </html>
+            

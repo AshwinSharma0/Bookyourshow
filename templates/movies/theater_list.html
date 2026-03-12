@@ -1,0 +1,27 @@
+{% extends "users/basic.html" %}
+{% load static %}
+
+{% block content %}
+
+<h1 class="title">Theaters for {{ movie.name }}</h1>
+
+<div class="theater-container">
+
+{% for theater in theaters %}
+
+<div class="theater-card">
+
+<div class="theater-info">
+<h2>{{ theater.name }}</h2>
+<p class="location">📍 {{ theater.location }}</p>
+</div>
+
+<a href="{% url 'seat_selection' theater.id %}" class="btn">Select Seats</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

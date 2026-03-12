@@ -1,0 +1,125 @@
+.title{
+    text-align:center;
+    margin:30px;
+}
+
+.movie-container{
+    width:80%;
+    margin:auto;
+}
+
+.movie-card{
+    display:flex;
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.movie-img{
+    width:150px;
+    border-radius:10px;
+    margin-right:20px;
+}
+
+.movie-info h2{
+    margin:0;
+}
+
+.rating{
+    color:green;
+    font-weight:bold;
+}
+
+.cast{
+    color:#555;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 15px;
+    background:#e50914;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+.theater-container{
+    width:80%;
+    margin:auto;
+}
+
+.theater-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.theater-info h2{
+    margin:0;
+}
+
+.location{
+    color:#666;
+}
+
+.btn{
+    padding:8px 15px;
+    background:#e50914;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+.screen{
+    width:300px;
+    margin:20px auto;
+    padding:10px;
+    background:black;
+    color:white;
+    text-align:center;
+}
+
+.seat-container{
+    display:grid;
+    grid-template-columns: repeat(5,60px);
+    gap:10px;
+    justify-content:center;
+    margin:30px;
+}
+
+.seat{
+    width:60px;
+    height:60px;
+    background:#ccc;
+    text-align:center;
+    line-height:60px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.seat.selected{
+    background:green;
+    color:white;
+}
+
+.seat.booked{
+    background:red;
+    color:white;
+    cursor:not-allowed;
+}
+.seat.selected{
+    background:green;
+    color:white;
+}
+
+.seat.booked{
+    background:red;
+    color:white;
+    cursor:not-allowed;
+}
